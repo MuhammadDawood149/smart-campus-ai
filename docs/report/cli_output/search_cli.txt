@@ -29,15 +29,15 @@ DLS depth limit [5]:
 Comparison: Hostel -> AI_Lab   (weighted graph, DLS limit 5)
 Algorithm          Found  Cost Steps  Expanded       ms  Path
 -------------------------------------------------------------------------------------------
-BFS                yes       7     3        10    0.029  Hostel -> Cafeteria -> Library -> AI_Lab
-UCS                yes       6     3         9    0.029  Hostel -> Cafeteria -> Science_Block -> AI_Lab
-A*                 yes       6     3         6    0.023  Hostel -> Cafeteria -> Science_Block -> AI_Lab
-DFS                yes       7     3         4    0.014  Hostel -> Cafeteria -> Library -> AI_Lab
-DLS                yes       7     3         4    0.014  Hostel -> Cafeteria -> Library -> AI_Lab
-IDS                yes       7     3        19    0.020  Hostel -> Cafeteria -> Library -> AI_Lab
-Bidirectional BFS  yes       7     3         4    0.020  Hostel -> Cafeteria -> Library -> AI_Lab
-Greedy Best-First  yes       6     3         4    0.023  Hostel -> Cafeteria -> Science_Block -> AI_Lab
-RBFS               yes       6     3         8    0.047  Hostel -> Cafeteria -> Science_Block -> AI_Lab
+BFS                yes       7     3        10    0.022  Hostel -> Cafeteria -> Library -> AI_Lab
+UCS                yes       6     3         9    0.021  Hostel -> Cafeteria -> Science_Block -> AI_Lab
+A*                 yes       6     3         6    0.018  Hostel -> Cafeteria -> Science_Block -> AI_Lab
+DFS                yes       7     3         4    0.013  Hostel -> Cafeteria -> Library -> AI_Lab
+DLS                yes       7     3         4    0.010  Hostel -> Cafeteria -> Library -> AI_Lab
+IDS                yes       7     3        19    0.017  Hostel -> Cafeteria -> Library -> AI_Lab
+Bidirectional BFS  yes       7     3         4    0.015  Hostel -> Cafeteria -> Library -> AI_Lab
+Greedy Best-First  yes       6     3         4    0.015  Hostel -> Cafeteria -> Science_Block -> AI_Lab
+RBFS               yes       6     3         8    0.037  Hostel -> Cafeteria -> Science_Block -> AI_Lab
 
 === Campus Search (mode: A*) ===
 1. Find route

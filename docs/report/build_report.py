@@ -28,7 +28,6 @@ import re
 import shutil
 import subprocess
 import sys
-from datetime import date
 
 REPORT_DIR = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(REPORT_DIR))
@@ -749,9 +748,6 @@ def title_page(r):
     for row in t.rows:
         for i, w in enumerate((3.2, 6.0, 6.8)):
             row.cells[i].width = Cm(w)
-    for _ in range(3):
-        r.doc.add_paragraph()
-    r.p("Date: %s" % date.today().strftime("%d %B %Y"), align=WD_ALIGN_PARAGRAPH.CENTER)
     r.page_break()
     r.h("Table of Contents", 1)
     r.field(r.doc.add_paragraph(), 'TOC \\o "1-2" \\h \\z \\u',
