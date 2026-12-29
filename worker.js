@@ -3,10 +3,8 @@ import { loadPyodide } from 'https://cdn.jsdelivr.net/pyodide/v314.0.8/full/pyod
 const PY = 'https://cdn.jsdelivr.net/pyodide/v314.0.8/full/';
 const say = (text) => postMessage({ progress: text });
 const ready = (async () => {
-  say('Loading Python');
-  const py = await loadPyodide({ indexURL: PY });
-  say('Loading NumPy');
-  await py.loadPackage(['numpy', 'jinja2', 'click', 'markupsafe'], { messageCallback() {} });
+  say('Loading Python and NumPy');
+  const py = await loadPyodide({ indexURL: PY, packages: ['numpy', 'jinja2', 'click', 'markupsafe'] });
   say('Starting the AI modules');
   const res = await fetch('app.zip');
   if (!res.ok) throw new Error('app.zip: HTTP ' + res.status);
